@@ -1,0 +1,154 @@
+<html lang="pt-br">
+<head>
+	<title>EDUCA IF</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="css\estilo.css">
+</head>
+<body>
+	<header>
+		<img id="logoEM" src="imagem/banner EM.png" alt="logo educa if">
+	</header>
+	<main id="cabecalho">
+		<div class="menuR" >
+			<h1>Conteúdos</h1>
+			<a href="Explicação funções Math.html">Funções Math</a>
+			<a href="Explicação condicional IF.html">Condicional IF</a>
+			<a href="Explicação repetição while.html">Repetição While</a>
+		</div>
+		<div class="menuR" >
+			<h1>Questões</h1>
+			<a href="Questões funções Math.html">Funções Math</a>
+			<a href="Questões condicional IF.html">Condicional IF</a>
+			<a href="Questões repetição while.html">Repetição While</a>
+		</div>
+		<div class="menuR" >
+			<h1>Gabaritos</h1>
+			<a href="Gabaritos funções Math.html">Funções Math</a>
+			<a href="Gabaritos condicional IF.html">Condicional IF</a>
+			<a href="Gabaritos repetição while.html">Repetição While</a>
+		</div>
+	</main>
+	<div id="contextoM">
+		<p>A Math é um objeto nativo do JavaScript que reúne várias funções matemáticas úteis. Com ela, é possível fazer cálculos como raiz quadrada, potência, arredondamento, parte inteira e geração de números aleatórios. Ela é muito usada quando precisamos resolver problemas matemáticos de forma prática no código.</p>
+		<p>Um detalhe importante é que Math deve ser escrito com M maiúsculo, porque ele é um objeto do JavaScript. As funções dele são acessadas com ponto por exemplo: Math.sqrt() 
+		</p>
+		<p id="principais" >Principais funções Math: </p>
+		<div id="atalhos">
+			<a href="#Mathsqrt">Math.sqrt</a>
+			<a href="#Mathpow">Math.pow</a>
+			<a href="#Mathrandom">Math.random</a>
+			<a href="#MathRound">Math.round</a>
+			<a href="#MathFloor">Math.floor</a>
+		</div>
+	</div>
+
+	<!--MathSQRT---------------------------------------------------------------------------->
+
+	<div id="Mathsqrt">
+		<div id="bannerMathsqrt">
+			<img id="bannerMS" src="imagem/bannerMS.png" alt="">
+		</div>
+		<div class="texto">
+			<p>Essa função calcula a raiz quadrada de um número, sendo ele dito pelo usuário do site ou não.</p>
+			<p class="exemplo">exemplo:</p>
+		</div>
+		<div id="fundoimgMS">
+			<img id="Mathsqrtimg" src="imagem/MathSqrt (2).png" alt="">
+		</div>
+		<div class="texto">
+			<p>a função Math.sqrt() faz a raiz quadrada de todo valor q esteja dentro de seus parênteses, nesse caso a variável “X” dita pelo usuário. </p>
+		</div>
+	</div>
+
+	<!--MathPow------------------------------------------------------------------------------------->
+	
+	<div id="Mathpow">
+		<div id="bannerMathPow">
+			<img id="BannerMP" src="imagem/bannerMP.png" alt="">
+		</div>
+		<div class="texto">
+			<p>Essa função serve para fazer potência, ou seja, elevar um número a outro, como: 2²
+			</p>
+			<p class="exemplo">exemplo:</p>
+		</div>
+		<div id="fundoimgMP">
+			<img id="Mathpowimg" src="imagem/Mathpow.png" alt="">
+		</div>
+		<div class="texto">
+			<p>a função Math.pow() faz potencia de um valor dentro do parênteses nesse caso “(x, y)”
+			o X e o valor que esta sendo feito a potencia e o Y o valor da potencia: ao quadrado, cubo e etc </p>
+		</div>
+	</div>
+
+	<!--MathRandom---------------------------------------------------------------------------------->
+	
+	<div id="Mathrandom">
+		<div id="bannerMathRandom">
+			<img id="BannerMR" src="imagem/bannerMR.png" alt="">
+		</div>
+		<div class="texto">
+			<p>A função Math.random() é usada para gerar um número aleatório em JavaScript.
+				<br>
+				Ela retorna sempre um valor entre 0 e 1, mas nunca exatamente 1.Ou seja, o resultado pode ser algo como: 0.23450
+			</p>
+			<p class="exemplo">exemplo:</p>
+		</div>
+		<div id="fundoimgMR">
+			<img id="MathRimg" src="imagem/MathR.png" alt="">
+		</div>
+		<div class="texto">
+			<p>O Math.random() gera um valor aleatório entre 0 a 1, mas pode ser aumentado seu limite colocando um * seguido de um número, sendo esse numero seu novo limite, se escreve assim: Math.random()*10 ou qualquer outro numero.</p>
+		</div>
+	</div>
+
+	<!--MathRound----------------------------------------------------------------------------------->
+	
+	<div id="MathRound">
+		<div id="bannerMathRound">
+			<img id="BannerMRo" src="imagem/bannerMRo.png" alt="">
+		</div>
+		<div class="texto">
+			<p>Essa função faz o arredondamento de um valor decimal para o inteiro mais próximo,
+				como de 1,9 pra 2 .
+			</p>
+			<p class="exemplo">exemplo:</p>
+		</div>
+		<div id="fundoimgMRo">
+			<img id="MathRoimg" src="imagem/MathRound.png" alt="">
+		</div>
+		<div class="texto">
+			<p>de 0 até 0,4 ele arredonda para baixo, 0,5 até ,9 ele arredonda para cima, ele pode ser combinado com o Math.random() para se ter valores inteiros aleatórios.</p>
+		</div>
+	</div>
+
+	<!--MathFloor----------------------------------------------------------------------------------->
+	
+	<div id="MathFloor">
+		<div id="bannerMathFloor">
+			<img id="BannerMF" src="imagem/bannerMF.png" alt="">
+		</div>
+		<div class="texto">
+			<p>semelhante a o Math.round ele também arredonda valores, porem para o valor mais baixo
+				como de 1,9 para 1.
+			</p>
+			<p class="exemplo">exemplo:</p>
+		</div>
+		<div id="fundoimgMF">
+			<img id="MathFimg" src="imagem/MathF.png" alt="">
+		</div>
+		<div class="texto">
+			<p>costuma ser usado em ocasiões mais especificas devido sua semelhança ao Math.round()</p>
+		</div>
+	</div>
+	<footer class="RodapeG">
+		<div class="RodapeAtalhos">
+		<a href="Questões funções Math.html">Questões</a>
+		<a href="logoEM">Voltar</a>
+		<a href="index.html">Pagina Inicial</a>
+		</div>
+		<p>Projeto de: Instituto Federal Campos Mato Grosso do Sul</p>
+		<p>Desenvolvido por: Jean Carlos Soares Dourado</p>
+
+	</footer>
+</body>
+</html>

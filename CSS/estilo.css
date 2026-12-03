@@ -1,0 +1,1182 @@
+@font-face {
+	font-family: "MinhaFonte";
+	src: url("../fontes/mvboli.ttf");
+	font-weight: normal;
+	font-style: normal;
+}
+body{
+	background-image: url(../imagem/fundo.png);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+header{
+	width: 100%;
+	height: 30vh;
+	
+}
+#logo{
+	width: 100%;
+	height: 100%;
+}
+#menus{
+	margin:0 auto;
+	display: flex;
+	justify-content: space-around;
+	width: 80%;
+	height: 40vh;
+
+}
+h1{
+	font-size: 5vh;
+	color: white;
+}
+.menu{
+	font-family: "MinhaFonte";
+	border-color: #10680D;
+	border-radius: 3vh;
+	border: 1px solid;
+	display: flex;
+	flex-direction: column;
+	background-color: #4FA74B;
+	width: 33vh;
+	height: 100%;
+	align-items: center;
+	justify-content: space-around;
+	a{
+		border-color: #10680D;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+		border: 1px solid;
+		background-color: #4E8F4C ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #10680D;
+		color: white;
+		text-decoration: none;
+	}
+}
+.menu2{
+	font-family: "MinhaFonte";
+	border-color: #5F6F85;
+	border-radius: 3vh;
+	border: 1px solid;
+	display: flex;
+	flex-direction: column;
+	background-color: #5C99F5;
+	width: 33vh;
+	height: 100%;
+	align-items: center;
+	justify-content: space-around;
+	a{
+		border-color: #5F6F85;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+		border: 1px solid;
+		background-color: #648FD0 ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #5F6F85;
+		color: white;
+		text-decoration: none;
+	}
+}
+.menu3{
+	font-family: "MinhaFonte";
+	border-color: #445C7E;
+	border-radius: 3vh;
+	border: 1px solid;
+	display: flex;
+	flex-direction: column;
+	background-color: #316CC5;
+	width: 33vh;
+	height: 100%;
+	align-items: center;
+	justify-content: space-around;
+	a{
+		border-color: #445C7E;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+		border: 1px solid;
+		background-color: #3460A3 ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #445C7E;
+		color: white;
+		text-decoration: none;
+	}
+}
+#rodape{
+	margin-top: 6vh;
+	background-color: #4885E1;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	height: 40vh;
+	width: 100%;
+	p{
+		color: white;
+		font-size: 3vh;
+	}
+
+}
+#cabecalho{
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	height: 50vh;
+	background-color: #3164B1;
+}
+.menuR{
+	font-family: "MinhaFonte";
+	display: flex;
+	flex-direction: column;
+	width: 40vh;
+	height: 100%;
+	align-items: center;
+	justify-content: space-around;
+	a{
+		border-color: #10680D;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+		border: 1px solid;
+		background-color: #4E8F4C ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #10680D;
+		color: white;
+		text-decoration: none;
+	}
+}
+
+/* pagina Explicação Math -------------------------------------------------------------------------*/
+
+#logoEM{
+	width: 100%;
+	height: 100%;
+}
+
+#contextoM{
+	margin: auto;
+	text-align: justify;
+	font-size: 4vh;
+	height: auto;
+	width: 70%;
+	#principais{
+		color: #00398E;
+	}
+	#atalhos{
+		height: 5vh;
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		margin-bottom: 4vh;
+		a{
+			color: white;
+			font-size: 3vh;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			margin-bottom: 3vh;
+			text-align: center;
+			texte
+			text-decoration: none;
+
+			background-color: #3164B1 ;
+			width: 25vh;
+			border-radius: 1vh;
+			height: 5vh;
+		}
+		a:visited{
+			border-color: #10680D;
+			color: white;
+			text-decoration: none;
+		}
+	}
+}
+.texto{
+	margin: auto;
+	text-align: justify;
+	font-size: 4vh;
+	height: 60vh;
+	width: 70%;
+}
+.exemplo{
+	color: #00398E;
+}
+
+/*Mathsqrt-----------------------------------------------------------------------------------------*/
+
+#Mathsqrt{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100vh;
+	width: 100%;
+}
+#bannerMathsqrt{
+	width: 100%;
+	height: 15vh;
+	#bannerMS{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgMS{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#Mathsqrtimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/*Mathpow---------------------------------------------------------------------------------------*/
+
+#Mathpow{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100vh;
+	width: 100%;
+}
+#bannerMathPow{
+	width: 100%;
+	height: 15vh;
+	#BannerMP{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgMP{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#Mathpowimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/*Mathrandom---------------------------------------------------------------------------------------*/
+
+#MathRandom{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100vh;
+	width: 100%;
+}
+#bannerMathRandom{
+	width: 100%;
+	height: 15vh;
+	#BannerMR{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgMR{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#MathRimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/*MathRound----------------------------------------------------------------------------------------*/
+
+#MathRound{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100vh;
+	width: 100%;
+}
+#bannerMathRound{
+	width: 100%;
+	height: 15vh;
+	#BannerMRo{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgMRo{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#MathRoimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/*MathFloor---------------------------------------------------------------------------------------*/
+
+#MathFloor{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 100vh;
+	width: 100%;
+}
+#bannerMathFloor{
+	width: 100%;
+	height: 15vh;
+	#BannerMF{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgMF{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#MathFimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/* Rodape --------------------------------------------------------------------------------*/
+
+.RodapeG{
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	background-color: #368434;
+	height: 40vh;
+	width: 100%;
+	p{
+		color: white;
+		font-size: 3vh;
+	}
+}
+.RodapeAtalhos{
+	display: flex;	
+
+	a{
+		color: white;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+		margin-top: 5vh;
+		margin-right: 3vh;
+		margin-left: 3vh;
+		background-color: #3164B1 ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #10680D;
+		color: white;
+		text-decoration: none;
+	}
+
+}
+
+/* Pagina Explicação Condicional IF -------------------------------------------------------*/
+
+#logoCIF{
+	width: 100%;
+	height: 100%;
+}
+
+#contextoCIF{
+	margin: auto;
+	text-align: justify;
+	font-size: 4vh;
+	height: auto;
+	width: 70%;
+	#principais{
+		color: #00398E;
+	}
+	#atalhos{
+		height: 5vh;
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		a{
+			color: white;
+			font-size: 3vh;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			margin-bottom: 3vh;
+			text-align: center;
+			texte
+			text-decoration: none;
+
+			background-color: #3164B1 ;
+			width: 25vh;
+			border-radius: 1vh;
+			height: 5vh;
+		}
+		a:visited{
+			border-color: #10680D;
+			color: white;
+			text-decoration: none;
+		}
+	}
+}
+.texto{
+	margin: auto;
+	text-align: justify;
+	font-size: 4vh;
+	height: 60vh;
+	width: 70%;
+}
+.exemplo{
+	color: #00398E;
+}
+
+/* IF ------------------------------------------------------------------------------------*/
+
+#IF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 130vh;
+	width: 100%;
+}
+#bannerIF{
+	width: 100%;
+	height: 15vh;
+	#BannerIF{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgIF{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#IFimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/* EIF ------------------------------------------------------------------------------------*/
+
+#EIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 140vh;
+	width: 100%;
+}
+#bannerEIF{
+	width: 100%;
+	height: 15vh;
+	#BannerEIF{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgEIF{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 80vh;
+}
+#EIFimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/* E --------------------------------------------------------------------------------------*/
+
+#E{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 140vh;
+	width: 100%;
+}
+#bannerE{
+	width: 100%;
+	height: 15vh;
+	#BannerE{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgE{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 90vh;
+}
+#Eimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/* WHILE --------------------------------------------------------------------------------------*/
+#logoWHILE{
+	height: 100%;
+	width: 100%;
+}
+#WHILE{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 140vh;
+	width: 100%;
+}
+#bannerWHILE{
+	width: 100%;
+	height: 15vh;
+	#BannerW{
+		width: 100%;
+		height: 100%;
+	}
+}
+#fundoimgW{
+	background-color: #4785E3;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	width: 100%;
+	height: 90vh;
+}
+#Wimg{
+	align-self: center;
+	height: 80%;
+	width: 80%;
+	border: 1vh solid;
+	border-color: #368434;
+}
+
+/* questoes -------------------------------------------------------------------------------*/
+
+.img_da_pagina{
+	display: flex;
+	width: 100%;
+	height: 30vh;
+	background-color: darkred;
+}
+.Qtexto{
+	margin: 4vh;
+	margin-bottom: 10vh;
+	align-self: center;
+	background-color: #BFCEDA;
+	border-radius: 4vh;: ;
+	width: 65%;
+	height: auto;
+	p{
+		margin-left: 1vh;
+		margin-right: 1vh;
+		font-size: 4vh;
+	}
+}
+.zona_atalhos{
+	margin: auto;
+	width: 70%;
+	height: auto;
+	margin-top: 4vh;
+	margin-bottom: 4vh;
+}
+.atalhos_das_questoes{
+	height: 5vh;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 4vh;
+	a{
+		color: white;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+
+		background-color: #3164B1 ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #10680D;
+		color: white;
+		text-decoration: none;
+	}
+}
+}
+
+/* Pagina Questões Math -------------------------------------------------------------------*/
+
+#pagina_questoes_Math{
+	height: 100%;
+	width: 100%;
+}
+
+/*-- questao 1 ----------------------------------------------------------------------------*/
+
+#Questao1m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_1_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_1_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 2 ----------------------------------------------------------------------------*/
+
+#Questao2m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_2_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_2_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 3 ----------------------------------------------------------------------------*/
+
+#Questao3m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_3_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_3_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 4 ----------------------------------------------------------------------------*/
+
+#Questao4m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_4_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_4_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 5 ----------------------------------------------------------------------------*/
+
+#Questao5m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_5_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_5_math{
+	width: 100%;
+	height: 100%;
+}
+
+/* pagina questoes Condicional If ----------------------------------------------------------*/
+
+#pagina_questoes_Condicional_If{
+	height: 100%;
+	width: 100%;
+}
+
+/*-- questao 1 ----------------------------------------------------------------------------*/
+
+#Questao1CIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_1_CIF{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_1_CIF{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 2 ----------------------------------------------------------------------------*/
+
+#Questao2CIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_2_CIF{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_2_CIF{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 3 ----------------------------------------------------------------------------*/
+
+#Questao3CIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_3_CIF{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_3_CIF{
+	width: 100%;
+	height: 100%;
+}
+
+/* pagina questoes Repetição ----------------------------------------------------------*/
+
+#pagina_questoes_repeticao_WHile{
+	height: 100%;
+	width: 100%;
+}
+
+/*-- questao 1 ----------------------------------------------------------------------------*/
+
+#Questao1W{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_1_W{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_1_W{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 2 ----------------------------------------------------------------------------*/
+
+#Questao2W{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_questao_2_W{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_questao_2_W{
+	width: 100%;
+	height: 100%;
+}
+
+/* gabarito -------------------------------------------------------------------------------*/
+
+.img_da_pagina{
+	display: flex;
+	width: 100%;
+	height: 30vh;
+	background-color: darkred;
+}
+.zona_atalhos{
+	margin: auto;
+	width: 70%;
+	height: auto;
+	margin-top: 4vh;
+	margin-bottom: 4vh;
+}
+.atalhos_das_questoes{
+	height: 5vh;
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 4vh;
+	a{
+		color: white;
+		font-size: 3vh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 3vh;
+		text-align: center;
+		texte
+		text-decoration: none;
+
+		background-color: #3164B1 ;
+		width: 25vh;
+		border-radius: 1vh;
+		height: 5vh;
+	}
+	a:visited{
+		border-color: #10680D;
+		color: white;
+		text-decoration: none;
+	}
+}
+.zona_gabarito_img{
+	margin-bottom: 5vh;
+	margin-top: 5vh;
+	display: flex;
+	justify-content: center;
+	background-color: #4785E3;
+	width: 100%;
+	height: auto;
+	img{
+		border: 1vh solid;
+		border-color: #368434;
+		margin-top: 4vh;
+		margin-bottom: 4vh;
+	}
+}
+}
+#pagina_gabarito_Math{
+	height: 100%;
+	width: 100%;
+}
+
+/*-- questao 1 ----------------------------------------------------------------------------*/
+
+#gabarito1m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_1_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_1_math{
+	width: 100%;
+	height: 100%;
+}
+
+
+/*-- questao 2 ----------------------------------------------------------------------------*/
+
+#gabarito2m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_2_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_2_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 3 ----------------------------------------------------------------------------*/
+
+#gabarito3m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_3_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_3_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 4 ----------------------------------------------------------------------------*/
+
+#gabarito4m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_4_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_4_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 5 ----------------------------------------------------------------------------*/
+
+#gabarito5m{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_5_Math{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_5_math{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- gabarito CIF  -------------------------------------------------------------------------*/
+
+#pagina_garito_CIF{
+	height: 100%;
+	width: 100%;
+}
+
+/*-- questao 1 ----------------------------------------------------------------------------*/
+
+#gabarito1CIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_1_CIF{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_1_CIF{
+	width: 100%;
+	height: 100%;
+}
+
+
+/*-- questao 2 ----------------------------------------------------------------------------*/
+
+#gabarito2CIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_2_CIF{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_2_CIF{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- questao 3 ----------------------------------------------------------------------------*/
+
+#gabarito3CIF{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_3_CIF{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_3_CIF{
+	width: 100%;
+	height: 100%;
+}
+
+/*-- gabarito W ---------------------------------------------------------------------------*/
+
+#pagina_garito_W{
+	height: 100%;
+	width: 100%;
+}
+
+/*-- questao 1 ----------------------------------------------------------------------------*/
+
+#gabarito1W{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_1_W{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_1_W{
+	width: 100%;
+	height: 100%;
+}
+
+
+/*-- questao 2 ----------------------------------------------------------------------------*/
+
+#gabarito2W{
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: auto;
+	width: 100%;
+}
+#zona_img_gabarito_2_W{
+	background-color: red;
+	width: 100%;
+	height: 15vh;
+}
+#img_gabarito_2_W{
+	width: 100%;
+	height: 100%;
+}
+
